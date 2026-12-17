@@ -9306,6 +9306,86 @@
       "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "body": "<p><strong>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</strong> — reported by Hugging Face Blog. AI summary pending review; read the full story at the source link below.</p>",
       "draft": true
+    },
+    {
+      "slug": "2026-12-17-meta-s-muse-can-now-make-images-and-videos-so-brace-for-holi",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "excerpt": "Ady on: Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "category": "AI News",
+      "date": "2026-12-17",
+      "read_minutes": 3,
+      "emoji": "📰",
+      "tags": [
+        "AI News"
+      ],
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "body": "<p><strong>Meta’s Muse can now make images and videos, so brace for holiday AI slop</strong> — reported by TechCrunch AI. AI summary pending review; read the full story at the source link below.</p>",
+      "draft": true
+    },
+    {
+      "slug": "2026-12-17-former-ai-researchers-allege-openai-and-anthropic-bent-safet",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "excerpt": "Ady on: Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "category": "AI News",
+      "date": "2026-12-17",
+      "read_minutes": 3,
+      "emoji": "📰",
+      "tags": [
+        "AI News"
+      ],
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "body": "<p><strong>Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</strong> — reported by TechCrunch AI. AI summary pending review; read the full story at the source link below.</p>",
+      "draft": true
+    },
+    {
+      "slug": "2026-12-17-ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills-",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "excerpt": "Ady on: Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "category": "AI News",
+      "date": "2026-12-17",
+      "read_minutes": 3,
+      "emoji": "📰",
+      "tags": [
+        "AI News"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "body": "<p><strong>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</strong> — reported by Hugging Face Blog. AI summary pending review; read the full story at the source link below.</p>",
+      "draft": true
+    },
+    {
+      "slug": "2026-12-17-the-download-the-internet-s-bot-takeover-and-introducing-ai-",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "excerpt": "Ady on: The Download: The internet’s bot takeover and introducing AI @ Work",
+      "category": "AI News",
+      "date": "2026-12-17",
+      "read_minutes": 3,
+      "emoji": "📰",
+      "tags": [
+        "AI News"
+      ],
+      "source_name": "MIT Tech Review AI",
+      "source_url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "body": "<p><strong>The Download: The internet’s bot takeover and introducing AI @ Work</strong> — reported by MIT Tech Review AI. AI summary pending review; read the full story at the source link below.</p>",
+      "draft": true
+    },
+    {
+      "slug": "2026-12-17-making-data-security-an-advantage-in-the-ai-era",
+      "title": "Making data security an advantage in the AI era",
+      "excerpt": "Ady on: Making data security an advantage in the AI era",
+      "category": "AI News",
+      "date": "2026-12-17",
+      "read_minutes": 3,
+      "emoji": "📰",
+      "tags": [
+        "AI News"
+      ],
+      "source_name": "MIT Tech Review AI",
+      "source_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "body": "<p><strong>Making data security an advantage in the AI era</strong> — reported by MIT Tech Review AI. AI summary pending review; read the full story at the source link below.</p>",
+      "draft": true
     }
   ],
   "site": {
