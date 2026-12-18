@@ -9546,6 +9546,22 @@
       "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "body": "<p><strong>Adding segmentation and text-free pointing to vLLM for Molmo 3</strong> — reported by Hugging Face Blog. AI summary pending review; read the full story at the source link below.</p>",
       "draft": true
+    },
+    {
+      "slug": "2026-12-18-thinking-machines-launches-its-real-time-ai-model-in-limited",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "excerpt": "Ady on: Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "category": "AI News",
+      "date": "2026-12-18",
+      "read_minutes": 3,
+      "emoji": "📰",
+      "tags": [
+        "AI News"
+      ],
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "body": "<p><strong>Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</strong> — reported by TechCrunch AI. AI summary pending review; read the full story at the source link below.</p>",
+      "draft": true
     }
   ],
   "site": {
