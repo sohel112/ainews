@@ -9530,6 +9530,22 @@
       "source_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "body": "<p><strong>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</strong> — reported by Hugging Face Blog. AI summary pending review; read the full story at the source link below.</p>",
       "draft": true
+    },
+    {
+      "slug": "2026-12-18-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "excerpt": "Ady on: Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "category": "AI News",
+      "date": "2026-12-18",
+      "read_minutes": 3,
+      "emoji": "📰",
+      "tags": [
+        "AI News"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "body": "<p><strong>Adding segmentation and text-free pointing to vLLM for Molmo 3</strong> — reported by Hugging Face Blog. AI summary pending review; read the full story at the source link below.</p>",
+      "draft": true
     }
   ],
   "site": {
